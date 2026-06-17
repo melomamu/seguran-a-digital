@@ -1,44 +1,81 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerador de senha</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emanuele Cunha de Melo - Vestibulares 2026</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <section class="conteudo">
-        <div class="conteudo-titulo">
-            <img src="unlock.svg" alt="cadeado fechado">
-            <h2 class="titulo-principal">Gerador de senhas</h2>
-            <h3 class="titulo-secundario">Gere instantaneamente uma senha aleatória e segura</h3>
+
+<section class="conteudo-principal">
+
+    <h2 class="titulo-principal">
+        Emanuele Cunha de Melo - Vestibulares 2026 <span>_</span>
+    </h2>
+
+    <div class="conteudo">
+
+        <div class="botoes">
+            <button class="botao ativo">FUVEST</button>
+            <button class="botao">UNICAMP</button>
+            <button class="botao">UNESP</button>
+            <button class="botao">UnB</button>
         </div>
-        <div class="conteudo-senha">
-            <label for="senha">Senha</label>
-            <input name="senha" type="text" id="campo-senha">
-        </div>
-        <div class="parametro">
-            <h3 class="parametro-titulo">Personalize sua senha</h3>
-            <div class="parametro-coluna__senha">
-                <div class="parametro-senha">
-    <h4 class="parametro-senha__titulo">Número de caracteres</h4>
-    <div class="parametro-senha-botoes">
-        <button class="parametro-senha__botao">-</button>
-        <p class="parametro-senha__texto">12</p>
-        <button class="parametro-senha__botao">+</button>
-    </div>
-</div>            
-                <div class="parametro-senha">
-                    <h4 class="parametro-senha__titulo">Características da senha</h4>
-                </div>
-                <div class="parametro-senha">
-                    <h4 class="parametro-senha__titulo">Força da senha</h4>
+
+        <div class="abas-textos">
+
+            <div class="aba-conteudo ativo">
+                <h3 class="aba-conteudo-titulo-principal">FUVEST 2026</h3>
+                <h4 class="aba-conteudo-titulo-secundario">Prova: 23/11/2026</h4>
+                <div class="contador">
+                    <div class="contador-digito"><p id="dias0"></p><p>dias</p></div>
+                    <div class="contador-digito"><p id="horas0"></p><p>horas</p></div>
+                    <div class="contador-digito"><p id="min0"></p><p>min</p></div>
+                    <div class="contador-digito"><p id="seg0"></p><p>seg</p></div>
                 </div>
             </div>
-        </div>
-    </section>
-</body>
 
+            <div class="aba-conteudo">
+                <h3>UNICAMP 2026</h3>
+                <h4>Prova: 26/10/2026</h4>
+                <div class="contador">
+                    <div class="contador-digito"><p id="dias1"></p><p>dias</p></div>
+                    <div class="contador-digito"><p id="horas1"></p><p>horas</p></div>
+                    <div class="contador-digito"><p id="min1"></p><p>min</p></div>
+                    <div class="contador-digito"><p id="seg1"></p><p>seg</p></div>
+                </div>
+            </div>
+
+            <div class="aba-conteudo">
+                <h3>UNESP 2026</h3>
+                <h4>Prova: 02/11/2026</h4>
+                <div class="contador">
+                    <div class="contador-digito"><p id="dias2"></p><p>dias</p></div>
+                    <div class="contador-digito"><p id="horas2"></p><p>horas</p></div>
+                    <div class="contador-digito"><p id="min2"></p><p>min</p></div>
+                    <div class="contador-digito"><p id="seg2"></p><p>seg</p></div>
+                </div>
+            </div>
+
+            <div class="aba-conteudo">
+                <h3>UnB 2026</h3>
+                <h4>Prova: 22/11/2026</h4>
+                <div class="contador">
+                    <div class="contador-digito"><p id="dias3"></p><p>dias</p></div>
+                    <div class="contador-digito"><p id="horas3"></p><p>horas</p></div>
+                    <div class="contador-digito"><p id="min3"></p><p>min</p></div>
+                    <div class="contador-digito"><p id="seg3"></p><p>seg</p></div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<script src="main.js"></script>
+
+</body>
 </html>
